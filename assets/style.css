@@ -1,0 +1,234 @@
+/* All commons css start */
+*{
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+ul,ol{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+    color: #dddddd;
+}
+.container{
+    width: 1320px;
+    margin: 0 auto;
+       
+}
+
+/* All commons css end */
+
+/* Header Part start */
+.HeaderPart{
+    padding: 50px 0;
+    background: black;
+   
+}
+.manu ul{
+    display: flex;
+   column-gap: 35px ;
+   
+}
+.manu ul li a{
+    display: flex;
+   column-gap: 35px ;
+   color: #dddddd;
+   
+   font-size: 16px;
+   font-weight: 400;
+}
+.manu ul li a:hover{
+    color: #3f1c1c;
+}
+
+
+.mainmanu{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.logo{
+    width: 15%;    
+
+}
+.manu{
+    width: 70%;
+}
+.icons{
+    width: 15%;
+    font-size: 20px;
+    
+}
+.icons i{
+    color: #dddddd;
+  
+}
+.icons{
+    display: flex;
+    align-items: center;
+    column-gap: 10px;
+}
+
+/* Header Part end */
+/* 2 */
+.banner{
+    position: relative;
+
+
+}
+.bannerli{
+    position: absolute;
+    top: 380px;
+    left: 316px;
+    color: #dddddd;
+}
+.banner2{
+    position: absolute;
+    top: 700px;
+    left: 316px;
+}
+.icon1{
+    position: absolute;
+    top: 900px;
+    left: 316px;
+    color: #dddddd;
+    font-size: 20px;
+    column-gap: 20px;
+
+}
+/* 3 */
+.linkin{
+    background: black;
+    color: #dddddd;
+    padding-top: 30px;
+}
+
+.habibi{
+ background: #212121;
+ border-radius: 0 15px 0;
+ text-align: center;
+
+}
+.habibi1{
+ background: #212121;
+ border-radius: 0 15px 0;
+  text-align: center;
+
+}
+.habibi2{
+ background: #212121;
+ border-radius: 0 15px 0;
+  text-align: center;
+
+}
+.habibi3{
+ background: #212121;
+ border-radius: 0 15px 0;
+  text-align: center;
+
+}
+.coss{
+    position: relative;
+}
+.coss img::after{
+    background: #d31c1c;
+    top: 0;
+    right: 0;
+    width: 550px;
+    height: 2px;
+    position: absolute;
+    content: "";
+}
+.gamecard{
+    background: #191919;
+}
+.gamecaedtwo{
+    text-align: right;
+    color: #dddddd;
+    padding-top: 50px;
+}
+.vasw{
+    margin-top: 170px;
+}
+
+/* 55 */
+.videss{
+    background: #000000;
+}
+
+ /*66*/
+.slidd{
+     margin-top: 100px;
+       background: #191919;
+       padding: 20px;
+}
+/* 77 */
+.control{
+    display: flex;
+    justify-content: center;
+    column-gap: 30px;
+    margin-top: 100px;
+
+}
+/* 88 */
+.temecad{
+     margin-top: 100px;
+       background: #191919;
+       padding: 20px;
+}
+
+/* hover */
+.main h1{
+    display: inline-block;
+    position: relative;
+}
+.main h1::before{
+    background: tomato;
+    height: 4px;
+    width: 100px;
+    bottom: 10px;
+    left: -100px;
+    content: "";
+    position: absolute;
+}
+
+
+.maina h1{
+    display: inline-block;
+    position: relative;
+}
+.maina h1::before{
+    background: tomato;
+    height: 4px;
+    width: 100px;
+    top: 33px;
+    right: -100px;
+    content: "";
+    position: absolute;
+}
+/* hover */
+
+
+
+@keyframes blur-fade {
+  0% { filter: blur(12px); opacity: 0; }
+  100% { filter: blur(0); opacity: 1; }
+}
+.animate-element {
+  animation: text-blur-keyframe 1.2s cubic-bezier(0.4, 0, 0.2, 1) 0.6s infinite;
+}
+
+/* Modified Keyframe definition */
+@keyframes text-blur-keyframe {
+  0% { filter: blur(12px); opacity: 0; }
+  100% { filter: blur(0); opacity: 1; }
+}
+.animate-element {
+  animation: blur-fade 1.8s cubic-bezier(0.25, 1, 0.5, 1) infinite alternate;
+}
+
+
+
